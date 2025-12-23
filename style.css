@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #e3f2fd, #fff);
+    margin: 0;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #1976d2;
+    color: white;
+}
+
+/* Flex Layout */
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Комбінатор */
+section > h2 {
+    color: #1976d2;
+}
+
+/* Клас */
+.item {
+    padding: 10px;
+    background-color: #bbdefb;
+    margin: 5px 0;
+    transition: transform 0.3s;
+}
+
+/* 2D трансформація */
+.item:hover {
+    transform: scale(1.05);
+}
+
+/* Анімація */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+section {
+    animation: fadeIn 1.5s ease-in;
+}
+
+/* Форма */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.about img {
+    width: 200px;        /* ширина фото */
+    height: auto;        /* зберігає пропорції */
+       
+}
+
+input, textarea {
+    padding: 10px;
+    border: 2px solid gray;
+    transition: background 0.3s, border 0.3s;
+}
+
+/* Hover для JS */
+.highlight {
+    background-color: #e3f2fd;
+    border-color: #1976d2;
+}
